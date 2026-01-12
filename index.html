@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Zona Juggling - Escuela de Malabares y Artes Circenses en Villa Mercedes, San Luis. Fundada por Cesar Luis Mansilla. Descubre el arte del movimiento.">
+    <meta name="theme-color" content="#0a0a0a">
+    <title>Zona Juggling | Escuela de Malabares</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">ZONA <span class="highlight">JUGGLING</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#escuela">La Escuela</a></li>
+            <li><a href="#clases">Clases</a></li>
+            <li><a href="#contacto" class="btn-nav">Inscribirse</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Desafía la <span class="gradient-text">Gravedad</span></h1>
+            <p class="fade-in delay-1">La primera escuela de malabares y artes circenses en Villa Mercedes, San Luis.
+            </p>
+            <div class="hero-btns fade-in delay-2">
+                <a href="#clases" class="btn btn-primary">Ver Clases</a>
+                <a href="#contacto" class="btn btn-outline">Contáctanos</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <!-- Abstract Juggling Animation built with CSS -->
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="escuela" class="section dark-bg">
+        <div class="container reverse-wrap">
+            <div class="text-col scroll-reveal">
+                <div class="section-tag">Sobre Nosotros</div>
+                <h2>El Arte del Movimiento</h2>
+                <p><strong>Zona Juggling</strong> nace de la visión de <strong>Cesar Luis Mansilla</strong> para crear
+                    un espacio único en Villa Mercedes. No solo enseñamos técnica; cultivamos la creatividad, la
+                    concentración y la magia de dominar lo imposible.</p>
+                <p>Nuestra metodología combina disciplina deportiva con expresión artística, apta para todas las edades
+                    y niveles.</p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="number">3+</span>
+                        <span class="label">Niveles</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">∞</span>
+                        <span class="label">Diversión</span>
+                    </div>
+                </div>
+            </div>
+            <div class="image-col scroll-reveal">
+                <div class="image-card glow-purple">
+                    <img src="about_img.png" alt="Enseñanza de malabares"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section id="clases" class="section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <div class="section-tag">Nuestros Programas</div>
+                <h2>Explora tus Habilidades</h2>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card scroll-reveal delay-1">
+                    <div class="card-icon"><i class="fas fa-bowling-ball"></i></div>
+                    <h3>Iniciación</h3>
+                    <p>Ideal para principiantes. Aprende los patrones básicos (cascada, fuentes) con pelotas, pañuelos y
+                        aros. Desarrolla coordinación mano-ojo.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Pelotas & Pañuelos</li>
+                        <li><i class="fas fa-check"></i> Postura Corporal</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card card-featured scroll-reveal">
+                    <div class="card-icon"><i class="fas fa-fire"></i></div>
+                    <h3>Avanzado & Clavas</h3>
+                    <p>Lleva tu técnica al siguiente nivel. Introducción a las clavas, passing, números (4+ objetos) y
+                        trucos complejos.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Clavas & Aros</li>
+                        <li><i class="fas fa-check"></i> Malabares en Grupo</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card scroll-reveal delay-2">
+                    <div class="card-icon"><i class="fas fa-ring"></i></div>
+                    <h3>Flow & Escena</h3>
+                    <p>No es solo lanzar, es actuar. Aprende a moverte en el escenario, contact juggling y manipulación
+                        de objetos estáticos.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Expresión Corporal</li>
+                        <li><i class="fas fa-check"></i> Creación de Rutinas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="section dark-bg">
+        <div class="container">
+            <div class="cta-box scroll-reveal">
+                <h2>¿Listo para empezar?</h2>
+                <p>Únete a la comunidad de malabaristas de Villa Mercedes. Las vacantes son limitadas.</p>
+                <div class="contact-methods">
+                    <a href="https://wa.me/5492657708115?text=Hola%20C%C3%A9sar!%20%F0%9F%A4%B9%E2%80%8D%E2%99%82%EF%B8%8F%20Vi%20la%20web%20de%20Zona%20Juggling%20y%20quiero%20m%C3%A1s%20info%20sobre%20las%20clases!%20%E2%9C%A8%F0%9F%8E%AA"
+                        class="contact-pill" target="_blank"><i class="fab fa-whatsapp"></i> +54 9 2657 70-8115</a>
+                    <a href="#" class="contact-pill"><i class="fab fa-instagram"></i> @ZonaJuggling</a>
+                    <a href="mailto:info@zonajuggling.com" class="contact-pill"><i class="far fa-envelope"></i>
+                        info@zonajuggling.com</a>
+                </div>
+                <div class="location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Villa Mercedes, San Luis, Argentina</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="brand">ZONA JUGGLING</div>
+            <p class="copyright">&copy; 2026 Zona Juggling. Designed for Cesar Luis Mansilla.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
